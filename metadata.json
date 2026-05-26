@@ -1,0 +1,6 @@
+{
+  "name": "Campelo Saúde: Medicina Inteligente",
+  "description": "An advanced clinical management and patient monitoring system powered by Gemini AI, featuring real-time vitals, intelligent medical scribing, and automated patient triage.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

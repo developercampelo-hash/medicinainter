@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.45);
+}
+
+/* Custom heartbeat pulsation animation */
+@keyframes ecg-scan {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-ecg-scan {
+  animation: ecg-scan 3s linear infinite;
+}
+
+/* Pulse effects */
+@keyframes ping-subtle {
+  0% { transform: scale(1); opacity: 1; }
+  70%, 100% { transform: scale(1.6); opacity: 0; }
+}
+
+.animate-ping-subtle {
+  animation: ping-subtle 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Custom styling for medical document renderings */
+.markdown-body {
+  font-family: inherit;
+  color: #374151;
+  line-height: 1.625;
+}
+.markdown-body h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+.markdown-body h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+.markdown-body h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+.markdown-body ul, .markdown-body ol {
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+  list-style-type: cubic;
+}
+.markdown-body li {
+  margin-bottom: 0.25rem;
+}
+.markdown-body strong {
+  font-weight: 700;
+  color: #111827;
+}
+.markdown-body blockquote {
+  border-left: 3px solid #14b8a6;
+  padding-left: 0.75rem;
+  color: #4b5563;
+  font-style: italic;
+  margin: 1rem 0;
+  background: #f0fdfa;
+  border-radius: 4px;
+}
